@@ -1,0 +1,88 @@
+=== npm install ===
+
+added 127 packages, and audited 128 packages in 15s
+
+28 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+=== npm run build ===
+
+> build
+> next build
+
+[33m[1m⚠[22m[39m No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+[35m[1mAttention[22m[39m: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+[36mhttps://nextjs.org/telemetry[39m
+
+[1m[38;2;173;127;168m▲ Next.js 16.2.6[39m[22m (Turbopack)
+- Experiments (use with caution):
+  · cpus: 2
+
+[37m[1m [22m[39m Creating an optimized production build ...
+[32m[1m✓[22m[39m Compiled successfully in 12.0s
+[37m[1m [22m[39m Running TypeScript ...
+[37m[1m [22m[39m Finished TypeScript in 191ms ...
+[37m[1m [22m[39m Collecting page data using 2 workers ...
+[37m[1m [22m[39m Generating static pages using 2 workers (0/47) ...
+[37m[1m [22m[39m Generating static pages using 2 workers (11/47) 
+[37m[1m [22m[39m Generating static pages using 2 workers (23/47) 
+[37m[1m [22m[39m Generating static pages using 2 workers (35/47) 
+[32m[1m✓[22m[39m Generating static pages using 2 workers (47/47) in 556ms
+[37m[1m [22m[39m Finalizing page optimization ...
+
+[4mRoute (app)[24m
+┌ ○ /
+├ ○ /_not-found
+├ ○ /admin
+├ ƒ /api/admin/metrics
+├ ƒ /api/admin/stats
+├ ƒ /api/ai-autopilot
+├ ƒ /api/alerts
+├ ƒ /api/analyze
+├ ƒ /api/automation/run-monitoring
+├ ƒ /api/billing/portal
+├ ƒ /api/competitor
+├ ƒ /api/competitors
+├ ƒ /api/competitors/delete
+├ ƒ /api/competitors/refresh
+├ ƒ /api/generate
+├ ƒ /api/generate-infographic-image
+├ ƒ /api/generate-infographic-slides
+├ ƒ /api/improve
+├ ƒ /api/infographic-generator
+├ ƒ /api/jobs/enqueue
+├ ƒ /api/marketplace/parse
+├ ƒ /api/parser/analyze
+├ ƒ /api/payments/create
+├ ƒ /api/payments/webhook
+├ ƒ /api/photo-analysis
+├ ƒ /api/remove-background
+├ ƒ /api/scraper/product
+├ ƒ /api/telegram/webhook
+├ ƒ /api/tracking/alerts
+├ ƒ /api/tracking/products
+├ ƒ /api/tracking/snapshots
+├ ƒ /api/usage/status
+├ ○ /billing
+├ ○ /contacts
+├ ○ /dashboard
+├ ○ /infographic-generator
+├ ○ /marketplace-ai-tools
+├ ○ /ozon-card-analysis
+├ ○ /payment-success
+├ ○ /pricing
+├ ○ /privacy
+├ ○ /refund-policy
+├ ○ /seller-score
+├ ○ /terms
+├ ○ /wb-card-analysis
+└ ○ /workspace
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
